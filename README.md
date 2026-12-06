@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:Jai Akash R** | | **Reg. No.:26014787** | |
+| **Name:** |Jai Akash R | **Reg. No.:** |26014787 |
 |---|---|---|---|
-| **Date:03-12-2026** | | **Batch / Section:2026-30** | |
+| **Date:03-12-2026** | 03-12-2026| **Batch / Section:2026-30** |260DJ084/19EE305 |
 
 ---
 
